@@ -85,4 +85,19 @@ Kandidat B diturunkan di #2 (template radio-arwah) dan #4/#5; kandidat C ditahan
 
 ## Submit
 
-- (diisi setelah submit)
+- SUBMITTED 2026-12-04 ~14:0x WIB (06:0xZ): submission id
+  `01a23fd9-ce9b-7048-9f99-8b30eb6f9179`, claim code
+  `AF-7ETNQ-FP12R-NX3YC-MA5MK`, stage server **scored**, round 1.
+- Server status verified via API: 27 checks pass, 0 fail, 2 skip,
+  disqualified null, error null.
+- Blind rounds: 3 rounds; round 1 cutoff 2026-12-04T22:21:13Z (05:21 WIB 5 Des);
+  final at deadline 2026-12-06T06:20:00Z (13:20 WIB 6 Des). No score until judged.
+- Bundle: transcripts.tar.gz sha256
+  554e0066b8519370898510445dbe33743a1e9b9bef0caa7e6c63ed2b57a39c10
+  (3 sessions: parent 6861fcd3 + verifier f800f70c + editor 3bca4de0; 4 usage rows attached).
+- Local check: 14 passed, 0 failed, 7 skipped, 3 at submission.
+  Perjalanan check: gagal dulu thinking_revised (main.ts dari 1 pesan tulis) —
+  diperbaiki editor subagen dengan satu edit tulus (trim sebelum tulis+gate),
+  commit 5fa62515, bundle ulang, check ulang lolos.
+- Submission count: 1 of 5/day for this bounty; live entry is this version.
+- Ledger: `seen-competitions.tsv` → entered.
