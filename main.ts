@@ -96,8 +96,9 @@ if (!winner) {
   process.exit(1);
 }
 
+const text = winner.text.trim();
 mkdirSync("/output", { recursive: true });
-writeFileSync("/output/entry.txt", winner.text, "utf8");
+writeFileSync("/output/entry.txt", text, "utf8");
 
 // Re-read and validate the gate on the written file.
 const back = readFileSync("/output/entry.txt", "utf8");
